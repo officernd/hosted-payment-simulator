@@ -13,7 +13,7 @@
     "babel-cli": "^6.26.0",
     "babel-core": "^6.26.0",
     "babel-preset-env": "^1.6.0",
-    "ejs": "^2.5.7",
+    "ejs": "^7.0.2",
     "express": "^4.16.2",
     "lodash": "^4.17.4"
   },
